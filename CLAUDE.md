@@ -1,6 +1,7 @@
 # MyRAG — Project Context
 
 Read this file at the start of every session. It holds the decisions made so far.
+Before changing summarization, storage or review behavior, read DECISIONS.md.
 
 **Status:** v1 done 2026-10-29; 2-week usage phase, no new features.
 

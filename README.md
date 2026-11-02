@@ -183,6 +183,7 @@ Save the file as UTF-8. The list must not be empty. Topic folders and `INDEX.md`
 | `.env.example` | Template for `.env`. |
 | `kb_template/` | Starter files for a new KB: `topics.example.yaml` holds the default topics. |
 | `CLAUDE.md` | Project decisions and v1 scope: the source of truth for design choices. |
+| `DECISIONS.md` | The reasoning behind those choices, rejected alternatives and open questions. |
 | `CLAUDE.local.md` | Optional personal notes for Claude Code (gitignored, not in the repo). |
 | `FUTURE_FEATURES.md` | Ideas deliberately left out of v1. |
 | `LICENSE` | MIT. |
